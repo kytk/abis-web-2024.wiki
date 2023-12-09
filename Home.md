@@ -9,7 +9,7 @@
 - [01_PCのスペック](01_PCのスペック)
 
 - 02_解析環境のセットアップ
-    - [02_1 チュートリアル用Lin4Neuroのセットアップ: Windows]
+    - [02_1 チュートリアル用Lin4Neuroのセットアップ: Windows](02_1 チュートリアル用Lin4Neuroのセットアップ: Windows)
     - [02_2 チュートリアル用Lin4Neuroのセットアップ: Intel macOS]
     - [02_3 macOSネイティブ環境でのソフトウェアセットアップ]
     - [02_4 Lin4Neuro Starter model]
