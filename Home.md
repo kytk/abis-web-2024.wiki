@@ -10,9 +10,9 @@
 
 - 02_解析環境のセットアップ
     - [02_1_チュートリアル用Lin4Neuroのセットアップ_Windows](02_1_チュートリアル用Lin4Neuroのセットアップ_Windows)
-    - [02_2 チュートリアル用Lin4Neuroのセットアップ: Intel macOS]
-    - [02_3 macOSネイティブ環境でのソフトウェアセットアップ]
-    - [02_4 Lin4Neuro Starter model]
+    - 02_2_チュートリアル用Lin4Neuroのセットアップ_Intel_macOS(現在準備中)
+    - 02_3_macOSネイティブ環境でのソフトウェアセットアップ(現在準備中)
+    - 02_4_Lin4Neuro_Starter_model(現在準備中)
 
 - 03_チュートリアル用テキスト・データ配布リポジトリのセットアップ
     - 2024年1月
