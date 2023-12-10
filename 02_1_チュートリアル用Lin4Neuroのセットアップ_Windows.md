@@ -57,16 +57,16 @@
 
         ![aria2c](img/win2204.png)
 
-        - ダウンロードが完了すると、`E:\l4n_win_20231209\l4n_win` フォルダの中に **L4N-2204-ABiS-20231209.ova** というファイルが生成されます
+        - ダウンロードが完了すると、`E:\l4n_win_20231210\l4n_win` フォルダの中に **L4N-2204-ABiS-20231210.ova** というファイルが生成されます
  
 
 - 一括ダウンロード: 十分にネットワークが安定している方は、以下からダウンロードしてください。30GBありますのでダウンロードには2〜3時間かかります。ネットワークが細い方は、上の分割ダウンロードを選択してください。分散ダウンロードの方がおそらく速いです
 
-    - [L4N-2204-ABiS-20231209.ovaのダウンロード(右クリックで「名前をつけてリンク先を保存…」で保存してください)](http://www.nemotos.net/l4n-abis/L4N-2204-ABiS-20231209.ova)
+    - [L4N-2204-ABiS-20231210.ovaのダウンロード(右クリックで「名前をつけてリンク先を保存…」で保存してください)](http://www.nemotos.net/l4n-abis/L4N-2204-ABiS-20231210.ova)
 
-    - L4N-2004-ABIS-20221107.ovaのmd5値は、`e43d699d319efec1b56a76cbf8ab41dc` になります。ファイルサイズの検証にお使いください
+    - L4N-2204-ABiS-20231210.ovaのmd5値は、`a06708a5b52c3dc50c7c1b808518a732` になります。ファイルサイズの検証にお使いください
 
-        - PowerShellから、`Get-FileHash -Algorithm md5 L4N-2204-ABiS-20231209.ova` で確認できます
+        - PowerShellから、`Get-FileHash -Algorithm md5 L4N-2204-ABiS-20231210.ova` で確認できます
 
 <a id="anchorC"></a>
 
@@ -78,7 +78,7 @@
 
 - ダウンロードしたインストーラーを用いてVirtualBox 7.0.12 をインストールします
 
-    - "VirtualBox 7.0.x needs the Microsoft Visual C++ 2019 Redistributable Package" という画面が出る方がいます
+    - "VirtualBox 7.0.12 needs the Microsoft Visual C++ 2019 Redistributable Package" という画面が出る方がいます
 
         ![vc++2019](img/vc2019.png)
 
