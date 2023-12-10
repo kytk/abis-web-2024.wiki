@@ -79,7 +79,7 @@ Lin4Neuroの仮想アプライアンスは30GBありますので、分散ダウ�
 
 ## C. VirtualBox 7.0.12以降 のインストール (所要時間約10分)
 
-チュートリアルでは、**<span style="color: red; ">VirtualBox 7.0.12以降</span>**の上で Lin4Neuro を動作させます。最新版の Lin4Neuro は、VirtualBox 7.0.12 で最適化されているため、前のバージョンのVirtualBoxを使用の方は**必ず7.0.12以降にアップグレードしてください。
+チュートリアルでは、**VirtualBox 7.0.12以降**の上で Lin4Neuro を動作させます。最新版の Lin4Neuro は、VirtualBox 7.0.12 で最適化されているため、前のバージョンのVirtualBoxを使用の方は必ず7.0.12以降にアップグレードしてください。
 
 - [VirtualBoxのサイト](https://www.virtualbox.org/wiki/Downloads) から、Windows用のVirtualBoxのインストーラーをダウンロードします
 
