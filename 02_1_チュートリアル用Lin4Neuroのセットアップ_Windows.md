@@ -82,7 +82,7 @@ Lin4Neuroの仮想アプライアンスは30GBありますので、分散ダウ�
 チュートリアルでは、**VirtualBox 7.0.12以降**の上で Lin4Neuro を動作させます。最新版の Lin4Neuro は、VirtualBox 7.0.12 で最適化されているため、前のバージョンのVirtualBoxを使用の方は必ず7.0.12以降にアップグレードしてください。
 
 - [VirtualBoxのサイト](https://www.virtualbox.org/wiki/Downloads) から、Windows用のVirtualBoxのインストーラーをダウンロードします
-    - [Windowsインストーラー VirtualBox 7.0.12](https://download.virtualbox.org/virtualbox/7.0.12/VirtualBox-7.0.12-159484-Win.exe)
+    - 右のリンクから直接インストーラーをダウンロードできます [Windowsインストーラー VirtualBox 7.0.12](https://download.virtualbox.org/virtualbox/7.0.12/VirtualBox-7.0.12-159484-Win.exe)
 
 - ダウンロードしたインストーラーを用いてVirtualBox 7.0.12 をインストールします
     - はじめてVirtualBoxをインストールされる方の中に、"VirtualBox 7.0.12 needs the Microsoft Visual C++ 2019 Redistributable Package" という画面が出る方がいます
