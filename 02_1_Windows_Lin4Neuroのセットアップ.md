@@ -38,7 +38,7 @@ Lin4Neuroの仮想アプライアンスは30GBありますので、分散ダウ�
 
 - 仮想マシンをインストールしたいハードディスク/SSD に"VMs"フォルダ(Virtual Machines の略)を作成します。ここでは、外付けSSDのEドライブに"VMs"フォルダを作成する前提とします。なお、フォルダ名にはスペースや日本語（カタカナを含む）を入れないことを強くお勧めします。
 
-- [Windows用ダウンローダー](https://github.com/kytk/abis-web-2024/releases/download/20231212/l4n_win_20231212.zip)をダウンロードします
+- [Windows用ダウンローダー](https://github.com/kytk/abis-web-2024/releases/download/20231214/l4n_win_20231214.zip)をダウンロードします
 - l4n_win_20231212.zip を E:\VMs の下にコピーします。（ご自身の環境にあわせて）
 - l4n_win_20231212.zip を展開します
 - l4n_win_20231212/l4n_win フォルダの中にある `get_L4N_win.bat` をダブルクリックします
