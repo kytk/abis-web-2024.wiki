@@ -1,11 +1,12 @@
 - [はじめに](#anchor0)
 - [A. 500GB以上あるハードディスク領域の確保](#anchorA)
-- [B. チュートリアル用Lin4Neuro仮想アプライアンスのダウンロード (2-3時間)](#anchorB)
-- [C. VirtualBox 7.0.12以降 のインストール (10分)](#anchorC)
-- [D. Lin4Neuro仮想アプライアンスのインポート (15分)](#anchorD)
-- [E. 仮想マシンの設定 (5分)](#anchorE)
-- [F. Lin4Neuroの起動 (5分)](#anchorF)
-- [参考. 仮想マシンの削除](#anchorG)
+- [B. Finderの設定](#anchorB)
+- [C. チュートリアル用Lin4Neuro仮想アプライアンスのダウンロード (2-3時間)](#anchorC)
+- [D. VirtualBox 7.0.12以降 のインストール (10分)](#anchorD)
+- [E. Lin4Neuro仮想アプライアンスのインポート (15分)](#anchorE)
+- [F. 仮想マシンの設定 (5分)](#anchorF)
+- [G. Lin4Neuroの起動 (5分)](#anchorG)
+- [参考. 仮想マシンの削除](#anchorH)
 
 <a id="anchor0"></a>
 
@@ -32,7 +33,12 @@
 
 <a id="anchorB"></a>
 
-## B. チュートリアル用Lin4Neuro仮想アプライアンスのダウンロード (所要時間約3-4時間)
+
+
+
+<a id="anchorC"></a>
+
+## C. チュートリアル用Lin4Neuro仮想アプライアンスのダウンロード (所要時間約3-4時間)
 
 ### 分散ダウンロード(推奨)
 
@@ -66,9 +72,9 @@ Lin4Neuroの仮想アプライアンスは27GBありますので、分散ダウ�
 - L4N-2204-ABiS-20231214.ovaのmd5値は、`1dbb0b839715d3cc131ab96cf735be9b` になります。ファイルサイズの検証にお使いください
     - ターミナルから、`openssl md5 L4N-2204-ABiS-20231214.ova` で確認できます
 
-<a id="anchorC"></a>
+<a id="anchorD"></a>
 
-## C. VirtualBox 7.0.12以降 のインストール (所要時間約10分)
+## D. VirtualBox 7.0.12以降 のインストール (所要時間約10分)
 
 チュートリアルでは、**VirtualBox 7.0.12以降**の上で Lin4Neuro を動作させます。最新版の Lin4Neuro は、VirtualBox 7.0.12 で最適化されているため、前のバージョンのVirtualBoxを使用の方は必ず7.0.12以降にアップグレードしてください。
 
@@ -81,9 +87,9 @@ Lin4Neuroの仮想アプライアンスは27GBありますので、分散ダウ�
 
     ![セットアップ後画像](img/vb7_01.png)
     
-<a id="anchorD"></a>
+<a id="anchorE"></a>
 
-## D. Lin4Neuro仮想アプライアンスのインポート (所要時間約15分) 
+## E. Lin4Neuro仮想アプライアンスのインポート (所要時間約15分) 
 
 - ダウンロードした仮想アプライアンス (L4N-2204-ABiS-20231214.ova) を用いて仮想マシンをインポートします
 
@@ -104,9 +110,9 @@ Lin4Neuroの仮想アプライアンスは27GBありますので、分散ダウ�
 
     ![仮想アプライアンスのインポート3](img/vb7_05.png)
 
-<a id="anchorE"></a>
+<a id="anchorF"></a>
 
-## E. 仮想マシンの設定 (所要時間約5分) 
+## F. 仮想マシンの設定 (所要時間約5分) 
 
 ### 1. メモリの設定
 
@@ -144,9 +150,9 @@ Lin4Neuroの仮想アプライアンスは27GBありますので、分散ダウ�
 
 - これで、設定は終了です
 
-<a id="anchorF"></a>
+<a id="anchorG"></a>
 
-## F. Lin4Neuroの起動 (所要時間約5分)
+## G. Lin4Neuroの起動 (所要時間約5分)
 
 - VirtualBoxのメイン画面から、 **L4N-2204-ABiS** を選択したうえで、 **起動** をクリックします
 
@@ -202,7 +208,7 @@ Lin4Neuroの仮想アプライアンスは27GBありますので、分散ダウ�
     git config --global --unset https.proxy
     ```
 
-<a id="anchorG"></a>
+<a id="anchorH"></a>
 
 ## 参考. 仮想マシンの削除 (チュートリアル後、不要になった場合)
 
