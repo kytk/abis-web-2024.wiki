@@ -191,7 +191,7 @@
 
 #### 5.1. インストール
 - 以下のリンクからインストーラーを入手できます
-- https://github.com/AlizaMedicalImaging/AlizaMS/releases/download/v1.8.3/AlizaMS-1.8.3.dmg
+    - https://www.nemotos.net/l4n-abis/macOS/AlizaMS-1.8.3.dmg
 
 #### 5.2. 確認
 - アプリケーションから AlizaMS を起動し、以下の画面が出れば大丈夫です
