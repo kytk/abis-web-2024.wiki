@@ -73,14 +73,14 @@
 
 ## git (バージョン指定なし)
 
-### インストール
+### gitのインストール
 - Command line tools for Xcode のインストールにより git を使うことが可能となります
 
     ```
     xcode-select --install
     ```
 
-### 確認
+### gitの確認
 - ターミナルから以下をタイプしていただき、バージョンが出力されれば大丈夫です
 
     ```
@@ -88,7 +88,7 @@
     ```
 
 ## Homebrew
-### インストール
+### Homebrewのインストール
 - ターミナルに以下をコピペしてください
 
     ```
@@ -102,7 +102,7 @@
     brew upgrade
     ```
 
-### 確認
+### Homebrewの確認
 - 以下でbrewでインストールできるアプリが確認できます
     ```
     brew list
@@ -115,8 +115,8 @@
     - https://www.python.org/downloads/ から最新のPython をダウンロードしてください
 - インストール後、改めてターミナルを起動します
 
-## Pythonの仮想環境の構築
-### 準備 (Anacondaの無効化)
+## Pythonの仮想環境構築
+### Pythonの仮想環境構築の準備: Anacondaの無効化
 - ターミナルを起動します
 - ターミナルに以下のように、最初に (base) と表示されている方は、Anacondaが有効になっています
 
@@ -149,7 +149,7 @@
     (python-abis) ユーザ名@ホスト名:~$
     ```
 
-### インストール
+### PyDicom, Python-gdcm, Numpy, Jupyterのインストール
 - 以下のようにしてpydicom, python-gdcm, numpy, jupyter をインストールします
     ```
     python3 -m pip install --upgrade pip
@@ -171,14 +171,14 @@
 
 
 ## Octave (バージョン指定なし)
-### インストール
+### Octaveのインストール
 - Homebrew 経由でインストールするのが簡単です。Homebrew自体のインストールは、https://brew.sh/index_ja をご覧ください
 
     ```
     brew install octave
     ```
 
-### 確認
+### Octaveの確認
 - ターミナルから以下をタイプします
 
     ```
@@ -187,13 +187,13 @@
 
 - GNU Octave, version 8.4.0 と表示されればOKです(バージョンは重要ではありませんので、古くても大丈夫です)
 
-### 5. AlizaMS (バージョン指定なし)
+## AlizaMS
 
-#### 5.1. インストール
-- 以下のリンクからインストーラーを入手できます
+### AlizaMSのインストール
+- 以下のリンクからインストーラーを入手できます。公式の配布は終了してしまいました
     - https://www.nemotos.net/l4n-abis/macOS/AlizaMS-1.8.3.dmg
 
-#### 5.2. 確認
+### AlizaMSの確認
 - アプリケーションから AlizaMS を起動し、以下の画面が出れば大丈夫です
 
     <img src="img/alizams0.png" width="60%">
@@ -204,61 +204,71 @@
     <img src="img/alizams1.png" width="75%">
 
 
-### 6. MRIcroGL (v1.2.20220720)
+## MRIcroGL (v1.2.20220720)
 
-#### 6.1. インストール
+### MRIcroGLのインストール
 - MRIcroGL は以下のリンクからインストーラーを入手できます
-- https://github.com/rordenlab/MRIcroGL/releases/download/v1.2.20220720/MRIcroGL_macOS.dmg
-- インストール後、以下のコマンドを実行し、.bash_profileに設定を書き込みます
+    - https://github.com/rordenlab/MRIcroGL/releases/download/v1.2.20220720/MRIcroGL_macOS.dmg
+
+### MRIcroGLの確認
+- SpotLightでMRIcroGLと検索し、起動すればOKです
+
+## dcm2niix (v1.0.20230411)
+### dcm2niix のインストール
+- 最新版のdcm2iix は以下のリンクから入手できます
+    - https://github.com/rordenlab/dcm2niix/releases/download/v1.0.20230411/dcm2niix_macos.zip
+- zipを解凍するとdcm2niixができます。これをターミナルから/Applications/dcm2niix に移動します
+    ```
+    mkdir /Applications/dcm2niix.app
+    mv dcm2niix /Applications/dcm2niix.app
+    ```
+
+### dcm2niix の確認
+- 以下を実行します
+    ```
+    /Applications/dcm2niix.app/dcm2niix --version
+    ```
+
+- こうすると、以下の画面が出ます
+
+- これに対して、「システム設定」→「プライバシーとセキュリティ」から「このまま許可」をクリックします
+
+- 改めて、以下を実行します
+    ```
+    /Applications/dcm2niix.app/dcm2niix --version
+    ```
+
+- そうすると下記の画面が出るので、そこで「開く」をクリックします。以下のようになればOKです
+    ```
+    Compression will be faster with 'pigz' installed http://macappstore.org/pigz/
+    Chris Rorden's dcm2niiX version v1.0.20230411  (JP2:OpenJPEG) (JP-LS:CharLS) Clang12.0.0 ARM (64-bit MacOS)
+    v1.0.20230411
+    ```
+
+- インストール後、以下のコマンドをターミナルにコピペし、.bash_profileに設定を書き込みます
 
     ```
     echo '' >> ~/.bash_profile
-    echo '#MRIcroGL' >> ~/.bash_profile
-    echo 'PATH=$PATH:/Applications/MRIcroGL.app/Contents/Resources' >> ~/.bash_profile
+    echo '#dcm2niix' >> ~/.bash_profile
+    echo 'PATH=/Applications/dcm2niix.app:$PATH' >> ~/.bash_profile
     ```
 
-#### 6.2. 確認
-- 一度ターミナルを終了し、ターミナルを再度起動した後に、以下をタイプしてください
-
+- ターミナルを一度閉じ、新たにターミナルを開いた後、以下を実行してください
     ```
     dcm2niix --version
     ```
 
-この結果が、v1.0.20220720 と表示されれば大丈夫です
-
-
-### 7. Heudiconv (バージョン指定なし)
-
-#### 7.1. インストール
-
-- ターミナルから以下をタイプしてください
+- こうなればOKです
 
     ```
-    pip3 install heudiconv
+    Compression will be faster with 'pigz' installed http://macappstore.org/pigz/
+    Chris Rorden's dcm2niiX version v1.0.20230411  (JP2:OpenJPEG) (JP-LS:CharLS) Clang12.0.0 ARM (64-bit MacOS)
+    v1.0.20230411
     ```
 
-#### 7.2. 確認
+## tree (バージョン指定なし)
 
-- ターミナルから以下をタイプしてください。0.11.6と出力されればOKです
-
-    ```
-    heudiconv --version
-    ```
-
-### 8. PyDicom (バージョン指定なし)
-
-#### 8.1. インストール
-
-- ターミナルから以下をタイプしてください
-
-    ```
-    pip3 install pydicom
-    ```
-
-
-### 9. tree (バージョン指定なし)
-
-#### 9.1. インストール
+### treeのインストール
 - tree は、ディレクトリ構造を表示するプログラムです
 - Homebrewで簡単にインストールできます
 - ターミナルから以下をタイプしてください
@@ -267,7 +277,7 @@
     brew install tree
     ```
 
-#### 9.2. 確認
+### treeの確認
 - ターミナルから以下をタイプしてください
 
     ```
@@ -277,52 +287,53 @@
 - ご自身がいるディレクトリの下にあるサブディレクトリが2階層まで表示されます
 
 
-### 10. XQuartz (2.8.2)
-- XQuartz は FSL の実行のために必要です
+## XQuartz
+- XQuartz は FSLおよびFreeSurfer の実行のために必要です
 
-#### 10.1. インストール
+### XQuartzのインストール
 - Homebrewが便利です
 
     ```
     brew install --cask xquartz
     ```
 
-#### 10.2. 確認
-- FSLが実行されればXQuartzもきちんとインストールされるのでここでは確認しません
+### XQuartzの確認
+- FSLおよびFreeSurferが実行されればXQuartzもきちんとインストールされるのでここでは確認しません
 
 
-### 11. FSL (6.0.5.2)
-#### 11.1. インストール
+## FSL (6.0.7.6)
+### FSLのインストール
 - 以下をターミナルから実行し、fslinstaller.pyを入手し、実行します。古いバージョンの fslinstaller.py は python3 に対応していないので、新しいバージョンを必ず入手してください
+- 下の例では、/usr/local/fsl にインストールする設定となっています
 
     ```
     cd ~/Downloads
     curl -O https://fsl.fmrib.ox.ac.uk/fsldownloads/fslinstaller.py
-    python3 fslinstaller.py 
+    /usr/bin/python3 fslinstaller.py -d /usr/local/fsl
     ```
 
-- インストール完了後、FSLの設定は .profile に記載されます。これが終わったら一度ターミナルを終了し、再びターミナルを起動します
+- インストール完了後、FSLの設定は .profile に記載されます。これが終わったら一度ログアウトし、再びログインします
 
-#### 11.2. 確認
+### FSLの確認
 - ターミナルから以下をタイプします
 
     ```
     fsl
     ```
 
-- これでFSLが立ち上がればOKです
+- これでFSLが立ち上がればOKです。6.0.7.6のはずです
 
     <img src="img/fsl.png" width="30%">
 
-### 12. MRtrix3 (バージョン指定なし)
-#### 12.1. インストール
+## MRtrix3 (バージョン指定なし)
+### MRtrix3のインストール
 - ターミナルから以下を実行します
 
     ```
     sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/MRtrix3/macos-installer/master/install)"
     ```
 
-#### 12.2. 確認
+### MRtrix3の確認
 - ターミナルから以下を実行します
 
     ```
@@ -333,6 +344,7 @@
 
     <img src="img/mrview.png" width="40%">
 
+(以下作業中です)
 
 ### 13. ANTs (バージョン指定なし)
 #### 13.1. インストール
@@ -383,19 +395,19 @@ ANTS
 - "call ANTS or ANTS --help" と出れば大丈夫です
 
 
-### 14. FreeSurfer (7.3.2)
+## FreeSurfer (7.4.1)
 
-#### 14.1. license.txt の入手
+### license.txt の入手
 - まだFreeSurferのライセンスをお持ちでない方は、https://surfer.nmr.mgh.harvard.edu/registration.html にアクセスし、必要事項を入力してください。license.txt を添付したメールがご自身のメールアドレスに送られてきますので、その license.txt を、ダウンロード フォルダにコピーしてください
 
-#### 14.2. インストール
+### FreeSurferのインストール
 
-- 以下でFreeSurfer 7.3.2のセットアップスクリプトを入手し、インストールを実行します。
+- 以下でFreeSurfer 7.4.1のセットアップスクリプトを入手し、インストールを実行します。
 
     ```
     cd ~/Downloads
-    curl -O https://gitlab.com/kytk/fs-scripts/-/raw/master/fs_setup_7.3.2_mac.sh
-    bash fs_setup_7.3.2_mac.sh
+    curl -O https://gitlab.com/kytk/fs-scripts/-/raw/master/fs_setup_7.4.1_mac.sh
+    bash fs_setup_7.4.1_mac.sh
     ```
 
 - チュートリアルで使うスクリプト集も手に入れます。ホームディレクトリの下に git フォルダを作成し、その下に入手します。
@@ -424,7 +436,7 @@ ANTS
 
 - 2と入力し、Enterを押すと、パスが設定されます。
 
-#### 14.3. 確認
+### FreeSurferの確認
 
 - ターミナルを新しく立ち上げた上で以下のコマンドをタイプしてください
 
@@ -436,7 +448,7 @@ ANTS
 
     <img src="img/freeview.png" width="40%">
 
-#### 14.4. 海馬解析のためのMCRをインストール
+### 海馬解析のためのMCRをインストール
 
 - さらに、海馬解析のためのMCRをインストールします
 
@@ -447,19 +459,8 @@ ANTS
 - 30分くらいかかると思いますがインストールされます
 
 
-### 15. 3D Slicer (5.0.3)
 
-#### 15.1. インストール
-- 本家サイトのネットワークが非常に重いので、別の場所にインストーラーを置きました。以下のリンクからダウンロードしてください
-- https://www.nemotos.net/l4n-abis/macOS/Slicer-5.0.3-macosx-amd64.dmg
-- ダウンロードしたら他のソフトと同じようにインストールします
-
-#### 15.2. 確認
-- インストール後、3D Slicerを起動します
-
-    <img src="img/slicer.png" width="40%">
-
-### 16. SPM12 と CONN21.a : Matlab をお持ちの場合
+## 16. SPM12 と CONN21.a : Matlab をお持ちの場合
 - SPM と CONN はMatlabを持っているか持っていないかでインストールの方法が変わります。Matlab をお持ちでない方は、次の 16. SPM と CONN: Matlab をお持ちでない場合 に従ってセットアップをしてください
 
 - Apple M1/M2 は、Matlab R2020b 以降でないと動作しませんのでご注意ください
