@@ -1,5 +1,3 @@
-## 目次
-
 - [はじめに](#anchor0)
 - [前提条件](#anchor1)
 - [インストールが必要なソフトウェア](#anchor2)
@@ -19,7 +17,7 @@
 <a id="anchor1"></a>
 ## 前提条件
 
-- CPUは Intel でも Apple M1/M2 でも問いません
+- CPUは Intel でも Apple M1/M2/M3 でも問いません
 - ターミナルはデフォルトの zsh でなく bash を使用することとします。ターミナルから以下のようにタイプしてください。
 
     ```
@@ -43,15 +41,14 @@
 
 ### 全期間共通していれる必要があるもの
 - git
+- homebrew
 - python3
 - Jupyter Notebook (bashとoctaveカーネル含む)
 
 ### 2024年1月
-- homebrew
 - octave
 - AlizaMS
 - MRIcroGL
-- Heudiconv
 - Pydicom
 - tree
 - XQuartz
