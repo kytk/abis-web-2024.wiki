@@ -46,7 +46,8 @@
 - Jupyter Notebook (bashとoctaveカーネル含む)
 
 ### 2024年1月
-- octave
+- pydicom, gdcm
+- Octave
 - AlizaMS
 - MRIcroGL
 - Pydicom
@@ -69,145 +70,122 @@
 <a id="anchor3"></a>
 ## ソフトウェア毎のインストールおよび確認方法
 
-### 0. Surf Ice
 
-#### 0.1. インストール
-- 以下のリンクからダウンロードしてください
+## git (バージョン指定なし)
 
-- https://www.nemotos.net/l4n-abis/macOS/Surfice_macOS.dmg
-
-- ダウンロードしたら他のソフトと同じようにインストールします
-
-- アプリケーション -> Surfice -> surfice で実行します
-
-- そうすると、以下の画面が表示されます
-
-    <img src="img/surfice_01.png" width="30%">
-
-- アプリケーション -> Surfice -> sample -> mni152_2009.mz3 を指定します
-
-    <img src="img/surfice_02.png" width="70%">
-
-- そうすると、以下のように表示されます
-
-    <img src="img/surfice_03.png" width="50%">
-
-### 1. git (バージョン指定なし)
-
-#### 1.1. インストール
+### インストール
 - Command line tools for Xcode のインストールにより git を使うことが可能となります
 
     ```
     xcode-select --install
     ```
 
-#### 1.2. 確認
+### 確認
 - ターミナルから以下をタイプしていただき、バージョンが出力されれば大丈夫です
 
     ```
     git --version
     ```
 
-### 2. Octave (バージョン指定なし)
+## Homebrew
+### インストール
+- ターミナルに以下をコピペしてください
 
-#### 2.1. インストール
+    ```
+    /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+    ```
+
+- すでにHomebrewをインストールされている方は以下によってアップデートしてください
+
+    ```
+    brew update
+    brew upgrade
+    ```
+
+### 確認
+- 以下でbrewでインストールできるアプリが確認できます
+    ```
+    brew list
+    ```
+
+## Python3 (3.10以降)
+### インストール
+- Anaconda をインストールされている方も以下を行なってください。Pythonの仮想環境を構築することで、環境を統一します
+- Python本家のPythonをインストールします
+    - https://www.python.org/downloads/ から最新のPython をダウンロードしてください
+- インストール後、改めてターミナルを起動します
+
+## Pythonの仮想環境の構築
+### 準備 (Anacondaの無効化)
+- ターミナルを起動します
+- ターミナルに以下のように、最初に (base) と表示されている方は、Anacondaが有効になっています
+
+    ```
+    (base) ユーザ名@ホスト名:~$
+    ```
+
+- この場合は、以下によって一時的にAnacondaを無効にできます
+
+    ```
+    conda deactivate
+    ```
+
+- これにより、ターミナルの表示は以下になり、(base)の表示がなくなります
+
+    ```
+    ユーザ名@ホスト名:~$
+    ```
+
+-　ホームディレクトリの下に abis を作成し、その下に仮想環境 abis-python を作成します
+    ```
+    mkdir ~/abis (既にある場合はエラーになりますが気にしないでください)
+    cd ~/abis
+    python3 -m venv python-abis
+    source python-abis/bin/activate
+    ```
+
+- そうすると、以下のように表示が変わります
+    ```
+    (python-abis) ユーザ名@ホスト名:~$
+    ```
+
+### インストール
+- 以下のようにしてpydicom, python-gdcm, numpy, jupyter をインストールします
+    ```
+    python3 -m pip install --upgrade pip
+    pip install pydicom python-gdcm numpy
+    ```
+
+- さらに以下により、jupyter用のbashとoctaveカーネルをインストールします
+    ```
+    pip install jupyter notebook
+    pip install bash_kernel
+    python3 -m bash_kernel.install
+    pip install octave_kernel
+    ```
+
+- これで、クリーンなPython環境が構築できます。なお、これを使う必要がなくなった場合は、以下で仮想環境から抜けられます
+    ```
+    deactivate
+    ```
+
+
+## Octave (バージョン指定なし)
+### インストール
 - Homebrew 経由でインストールするのが簡単です。Homebrew自体のインストールは、https://brew.sh/index_ja をご覧ください
 
     ```
     brew install octave
     ```
 
-#### 2.2. 確認
+### 確認
 - ターミナルから以下をタイプします
 
     ```
     octave --version
     ```
 
-- GNU Octave, version 7.2.0 と表示されればOKです(バージョンは重要ではありませんので、古くても大丈夫です)
-
-### 3. Python3 (3.10.8以降)
-
-#### 3.1. インストール
-- PythonもHomebrewで入れるのが簡単です。
-
-    ```
-    brew install python3
-    ```
-
-#### 3.2. 確認
-- ターミナルを起動し、以下をタイプしてください。Python 3.10.8 以降であれば大丈夫です
-
-    ```
-    python3 --version
-    ```
-
-#### 3.3 python の確認
-- Monterey から python3 にはパスが通っても python にパスが通っていないことがありえます。これはMRtrix3 でエラーになりますので、確認します。
-- ターミナルから以下をタイプしてください
-
-    ```
-    which python
-    ```
-
-- これで何も出力が帰ってこない場合、以下をタイプしてください
-
-    ```
-    which python3
-    ```
-
-- この結果はおそらく、以下の2つのパターンです
-
-    - `/usr/local/bin/python3`
-    - `/opt/homebrew/bin/python3`
-
-- `/usr/local/bin/python3` の場合、以下をタイプしてください
-
-    ```
-    sudo ln -s -f /usr/local/bin/python3 /usr/local/bin/python
-    ```
-
-- `/opt/homebrew/bin/python3` の場合、以下をタイプしてください
-
-    ```
-    sudo ln -s -f /opt/homebrew/bin/python3 /opt/homebrew/bin/python
-    ```
-
-- この上で改めて以下をタイプしてください
-
-    ```
-    which python
-    ```
-
-- 今度は、`/usr/local/bin/python` もしくは `/opt/homebrew/bin/python` と出力されるはずです
-
-
-
-### 4. Jupyter Notebook および bash と octave のカーネル (バージョン指定なし)
-
-#### 4.1. インストール
-- Pythonをインストールした後、以下を実行してください
-- pip を最新化しないと octave_kernel が入らないことがあるので、最初に pip を最新化します
-
-    ```
-    python3 -m pip install --upgrade pip
-    pip3 install jupyter notebook
-    pip3 install bash_kernel
-    python3 -m bash_kernel.install
-    pip3 install octave_kernel
-    ```
-
-#### 4.2. 確認
-- ターミナルから以下をタイプしてください
-
-    ```
-    jupyter-notebook
-    ```
-
-- WebブラウザにJupyterという画面が出ることを確認してください。さらに、右側の"New"を押して、"octave" "bash" というメニューがあることを確認してください。ページを消した後、Jupyter Notebookを起動したターミナルで、control + c を押すとJupyter Notebookのサーバーをシャットダウンできますので y を押してシャットダウンしてください
-
-    <img src="img/jupyter.png" width="80%">
-
+- GNU Octave, version 8.4.0 と表示されればOKです(バージョンは重要ではありませんので、古くても大丈夫です)
 
 ### 5. AlizaMS (バージョン指定なし)
 
