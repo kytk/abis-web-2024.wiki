@@ -188,26 +188,7 @@ Lin4Neuroの仮想アプライアンスは約30GBありますので、分散ダ�
 
 ### プロキシサーバーを使っている場合(該当する方のみ)
 
-- PCがプロキシサーバを経由して外部ネットワークに接続されている場合は、先にターミナルから以下のコマンドを入力し、システムに対するプロキシ設定およびGitに対するプロキシ設定を行って下さい
-
-    ```
-    #システムのプロキシ設定
-    cat << 'EOS' > proxy.sh
-    MY_PROXY_URL="プロキシ名:ポート番号"
-    
-    HTTP_PROXY=$MY_PROXY_URL
-    HTTPS_PROXY=$MY_PROXY_URL
-    FTP_PROXY=$MY_PROXY_URL
-    http_proxy=$MY_PROXY_URL
-    https_proxy=$MY_PROXY_URL
-    ftp_proxy=$MY_PROXY_URL
-
-    export HTTP_PROXY HTTPS_PROXY FTP_PROXY http_proxy https_proxy ftp_proxy
-    EOS
-
-    sudo cp proxy.sh /etc/profile.d/proxy.sh
-    source /etc/profile.d/proxy.sh
-    ```
+- お使いのmacOSがプロキシサーバを経由して外部ネットワークに接続されている場合は、[macOSユーザーガイド: Macでプロキシサーバ設定を入力する](https://support.apple.com/ja-jp/guide/mac-help/mchlp25912/mac)を参考にシステムに対するプロキシ設定を行ったうえでGitに対するプロキシ設定を行って下さい
 
 
     ```
