@@ -132,8 +132,9 @@
     ```
 
 -　ホームディレクトリの下に abis を作成し、その下に仮想環境 abis-python を作成します
+
     ```
-    mkdir ~/abis (既にある場合はエラーになりますが気にしないでください)
+    mkdir ~/abis #既にある場合はエラーになりますが気にしないでください
     cd ~/abis
     python3 -m venv python-abis
     source python-abis/bin/activate
