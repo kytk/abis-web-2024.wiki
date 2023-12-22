@@ -223,7 +223,6 @@
 - Safariでダウンロードすると自動でzipが解凍されてdcm2niixができます。これをターミナルから/Applications/dcm2niix に移動します
     ```
     mkdir /Applications/dcm2niix
-    cd ~/Downloads
     cp ~/Downloads/dcm2niix /Applications/dcm2niix
     ```
 
