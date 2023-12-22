@@ -520,7 +520,7 @@
     mkdir conn22a
     unzip conn22a.zip -d conn22a
     cd conn22a
-    mv conn conn21a
+    mv conn conn22a
     [ ! -d ~/conn ] && mkdir ~/conn
     cp -r conn22a ~/conn
     ```
