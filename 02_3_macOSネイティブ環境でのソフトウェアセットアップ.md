@@ -191,7 +191,7 @@
 
 ### AlizaMSのインストール
 - 以下のリンクからインストーラーを入手できます。公式の配布は終了してしまいました
-    - https://www.nemotos.net/l4n-abis/macOS/AlizaMS-1.8.3.dmg
+    - https://www.nemotos.net/l4n-abis/macOS_2023/AlizaMS-1.8.3.dmg
 
 ### AlizaMSの確認
 - アプリケーションから AlizaMS を起動し、以下の画面が出れば大丈夫です
