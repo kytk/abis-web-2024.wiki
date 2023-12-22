@@ -42,21 +42,19 @@
 ### 全期間共通していれる必要があるもの
 - git
 - homebrew
-- python3
 - Jupyter Notebook (bashとoctaveカーネル含む)
 
 ### 2024年1月
-- pydicom, gdcm
 - Octave
 - AlizaMS
 - MRIcroGL
-- Pydicom
 - tree
 - XQuartz
 - FSL
 
 ### 2024年2月
 - FreeSurfer
+- FSL
 - MRtrix3
 - ANTs
 - NODDI toolbox
@@ -74,7 +72,7 @@
 ## git (バージョン指定なし)
 
 ### gitのインストール
-- Command line tools for Xcode のインストールにより git を使うことが可能となります
+- Command line tools for Xcode のインストールにより git (およびpython3) を使うことが可能となります
 
     ```
     xcode-select --install
@@ -86,6 +84,8 @@
     ```
     git --version
     ```
+
+----
 
 ## Homebrew
 ### Homebrewのインストール
@@ -108,15 +108,10 @@
     brew list
     ```
 
-## Python3 (3.10以降)
-### インストール
-- Anaconda をインストールされている方も以下を行なってください。Pythonの仮想環境を構築することで、環境を統一します
-- Python本家のPythonをインストールします
-    - https://www.python.org/downloads/ から最新のPython をダウンロードしてください
-- インストール後、改めてターミナルを起動します
+----
 
-## Pythonの仮想環境構築
-### Pythonの仮想環境構築の準備: Anacondaの無効化
+## Python3の仮想環境構築
+### Python3の仮想環境構築の準備: Anacondaの無効化
 - ターミナルを起動します
 - ターミナルに以下のように、最初に (base) と表示されている方は、Anacondaが有効になっています
 
@@ -150,10 +145,10 @@
     ```
 
 ### PyDicom, Python-gdcm, Numpy, Jupyterのインストール
-- 以下のようにしてpydicom, python-gdcm, numpy, jupyter をインストールします
+- 以下のようにしてpydicom, gdcm, numpy, jupyter をインストールします
     ```
     python3 -m pip install --upgrade pip
-    pip install pydicom python-gdcm numpy
+    pip install pydicom gdcm numpy
     ```
 
 - さらに以下により、jupyter用のbashとoctaveカーネルをインストールします
@@ -168,6 +163,8 @@
     ```
     deactivate
     ```
+
+----
 
 
 ## Octave (バージョン指定なし)
@@ -187,6 +184,8 @@
 
 - GNU Octave, version 8.4.0 と表示されればOKです(バージョンは重要ではありませんので、古くても大丈夫です)
 
+----
+
 ## AlizaMS
 
 ### AlizaMSのインストール
@@ -203,6 +202,7 @@
 
     <img src="img/alizams1.png" width="75%">
 
+----
 
 ## MRIcroGL (v1.2.20220720)
 
@@ -212,6 +212,8 @@
 
 ### MRIcroGLの確認
 - SpotLightでMRIcroGLと検索し、起動すればOKです
+
+----
 
 ## dcm2niix (v1.0.20230411)
 ### dcm2niix のインストール
@@ -266,6 +268,8 @@
     v1.0.20230411
     ```
 
+----
+
 ## tree (バージョン指定なし)
 
 ### treeのインストール
@@ -286,6 +290,7 @@
 
 - ご自身がいるディレクトリの下にあるサブディレクトリが2階層まで表示されます
 
+----
 
 ## XQuartz
 - XQuartz は FSLおよびFreeSurfer の実行のために必要です
@@ -300,19 +305,20 @@
 ### XQuartzの確認
 - FSLおよびFreeSurferが実行されればXQuartzもきちんとインストールされるのでここでは確認しません
 
+----
 
 ## FSL (6.0.7.6)
 ### FSLのインストール
-- 以下をターミナルから実行し、fslinstaller.pyを入手し、実行します。古いバージョンの fslinstaller.py は python3 に対応していないので、新しいバージョンを必ず入手してください
+- 以下をターミナルから実行し、最新のfslinstaller.pyを入手し、実行します。
 - 下の例では、/usr/local/fsl にインストールする設定となっています
 
     ```
     cd ~/Downloads
-    curl -O https://fsl.fmrib.ox.ac.uk/fsldownloads/fslinstaller.py
+    curl -O https://www.nemotos.net/l4n-abis/macOS_2023/fslinstaller.py
     /usr/bin/python3 fslinstaller.py -d /usr/local/fsl
     ```
 
-- インストール完了後、FSLの設定は .profile に記載されます。これが終わったら一度ログアウトし、再びログインします
+- インストール完了後、FSLの設定は .bash_profile に記載されます。これが終わったら一度ログアウトし、再びログインします
 
 ### FSLの確認
 - ターミナルから以下をタイプします
@@ -324,6 +330,8 @@
 - これでFSLが立ち上がればOKです。6.0.7.6のはずです
 
     <img src="img/fsl.png" width="30%">
+
+----
 
 ## MRtrix3 (バージョン指定なし)
 ### MRtrix3のインストール
@@ -344,56 +352,55 @@
 
     <img src="img/mrview.png" width="40%">
 
-(以下作業中です)
+----
 
-### 13. ANTs (バージョン指定なし)
-#### 13.1. インストール
+### ANTs (バージョン指定なし)
+#### ANTsのインストール
 - ターミナルに以下をコピペします
 
 - intel macの場合
 
-```
-cd ~/Downloads
-curl -O https://www.nemotos.net/l4n-abis/macOS/ANTS_x64.zip
-unzip ANTS_x64.zip -d ~/
-grep '$HOME/ANTS/install/bin' ~/.bash_profile > /dev/null
-if [ $? -eq 1 ]; then
-  echo "" >> ~/.bash_profile
-  echo "#ANTs" >> ~/.bash_profile
-  echo 'export ANTSPATH=$HOME/ANTS/install/bin' >> ~/.bash_profile
-  echo 'export PATH=$PATH:$ANTSPATH' >> ~/.bash_profile
-fi
-
-```
+    ```
+    cd ~/Downloads
+    curl -O https://www.nemotos.net/l4n-abis/macOS_2023/ANTS_x64.zip
+    unzip ANTS_x64.zip -d ~/
+    grep '$HOME/ANTS/install/bin' ~/.bash_profile > /dev/null
+    if [ $? -eq 1 ]; then
+      echo "" >> ~/.bash_profile
+      echo "#ANTs" >> ~/.bash_profile
+      echo 'export ANTSPATH=$HOME/ANTS/install/bin' >> ~/.bash_profile
+      echo 'export PATH=$PATH:$ANTSPATH' >> ~/.bash_profile
+    fi
+    ```
 
 - Apple M1/M2の場合
 
-```
-cd ~/Downloads
-curl -O https://www.nemotos.net/l4n-abis/macOS/ANTS_arm64.zip
-unzip ANTS_arm64.zip -d ~/
-grep '$HOME/ANTS/install/bin' ~/.bash_profile > /dev/null
-if [ $? -eq 1 ]; then
-  echo "" >> ~/.bash_profile
-  echo "#ANTs" >> ~/.bash_profile
-  echo 'export ANTSPATH=$HOME/ANTS/install/bin' >> ~/.bash_profile
-  echo 'export PATH=$PATH:$ANTSPATH' >> ~/.bash_profile
-fi
+    ```
+    cd ~/Downloads
+    curl -O https://www.nemotos.net/l4n-abis/macOS_2023/ANTS_arm64.zip
+    unzip ANTS_arm64.zip -d ~/
+    grep '$HOME/ANTS/install/bin' ~/.bash_profile > /dev/null
+    if [ $? -eq 1 ]; then
+      echo "" >> ~/.bash_profile
+      echo "#ANTs" >> ~/.bash_profile
+      echo 'export ANTSPATH=$HOME/ANTS/install/bin' >> ~/.bash_profile
+      echo 'export PATH=$PATH:$ANTSPATH' >> ~/.bash_profile
+    fi
+    ```
 
-```
 
-
-#### 13.2. 確認
+### ANTSの確認
 - ターミナルを一度閉じて、再度ターミナルを開きます
 
 - ターミナルから以下を実行します
 
-```
-ANTS
-```
+    ```
+    ANTS
+    ```
 
 - "call ANTS or ANTS --help" と出れば大丈夫です
 
+----
 
 ## FreeSurfer (7.4.1)
 
@@ -458,14 +465,14 @@ ANTS
 
 - 30分くらいかかると思いますがインストールされます
 
+----
 
+## SPM12 と CONN22.a : Matlab をお持ちの場合
+- SPM と CONN はMatlabを持っているか持っていないかでインストールの方法が変わります。Matlab をお持ちでない方は、次の "SPM と CONN: Matlab をお持ちでない場合" に従ってセットアップをしてください
 
-## 16. SPM12 と CONN21.a : Matlab をお持ちの場合
-- SPM と CONN はMatlabを持っているか持っていないかでインストールの方法が変わります。Matlab をお持ちでない方は、次の 16. SPM と CONN: Matlab をお持ちでない場合 に従ってセットアップをしてください
+- Matlab R2023b 以降、Apple siliconにnative対応しましたが、ときにバグがあるようです。チュートリアルは、Matlab R2022b の環境で構築しています。
 
-- Apple M1/M2 は、Matlab R2020b 以降でないと動作しませんのでご注意ください
-
-#### 16.1. SPM12のインストール
+### SPM12のインストール
 - GitHub経由が便利です
 - ホームディレクトリの下に spm12 をインストールすることとします
 
@@ -483,7 +490,7 @@ ANTS
 
 - この後、Matlabのパス設定で、/Users/ご自分のユーザ名/spm12 を指定してください
 
-#### 16.2. SPM12の確認
+### SPM12の確認
 - Matlab から
 
     ```
@@ -492,25 +499,25 @@ ANTS
 
 とタイプし、SPMが起動すればOKです
 
-#### 16.3. CONN 21.a のインストール
-- 異なるバージョンを使うことができるように、ホームディレクトリの下に conn を作成し、その下に、conn21a をインストールすることにします
+### CONN 22.a のインストール
+- 異なるバージョンを使うことができるように、ホームディレクトリの下に conn を作成し、その下に、conn22a をインストールすることにします
 
 - ターミナルで以下をタイプします
 
     ```
     cd ~/Downloads
-    curl -O https://www.nitrc.org/frs/download.php/12426/conn21a.zip
-    mkdir conn21a
-    unzip conn21a.zip -d conn21a
-    cd conn21a
+    curl -O https://www.nitrc.org/frs/download.php/12426/conn22a.zip
+    mkdir conn22a
+    unzip conn22a.zip -d conn22a
+    cd conn22a
     mv conn conn21a
     [ ! -d ~/conn ] && mkdir ~/conn
-    cp -r conn21a ~/conn
+    cp -r conn22a ~/conn
     ```
 
-- その後、Matlab のパス設定で、/Users/ご自分のユーザ名/conn/conn21a を指定してください
+- その後、Matlab のパス設定で、/Users/ご自分のユーザ名/conn/conn22a を指定してください
 
-#### 16.3. CONN 21.a の確認
+#### CONN 22.a の確認
 - Matlabから
 
     ```
@@ -520,68 +527,72 @@ ANTS
 とタイプし、CONNが起動すればOKです
 
 
-### 17. SPM12 と CONN21.a : Matlab をお持ちでない場合
+## SPM12 と CONN21.a : Matlab をお持ちでない場合
 
-- チュートリアル用に SPM12 と CONN21.a を Matlab がなくても動作するようにスタンドアロン版を作成しました。以下に従ってセットアップを行ってください
+- チュートリアル用に SPM12 と CONN21.a を Matlab がなくても動作するようにスタンドアロン版を作成しました。Intel macでもApple siliconでも動作します。以下に従ってセットアップを行ってください
 
-#### 17.1. Matlab Runtime R2020b の入手
+### Matlab Runtime R2022b の入手
 
-- ターミナルに以下を入力し、Matlab Runtime R2020b を入手します。Intel Mac, Apple M1 ともに共通です。
+- ターミナルに以下を入力し、Matlab Runtime R2022b を入手します。Intel Mac, Apple M1 ともに共通です。
 
     ```
     cd ~/Downloads
-    curl -O https://ssd.mathworks.com/supportfiles/downloads/R2020b/Release/8/deployment_files/installer/complete/maci64/MATLAB_Runtime_R2020b_Update_8_maci64.dmg.zip
-    unzip MATLAB_Runtime_R2020b_Update_8_maci64.dmg.zip
+    curl -O https://ssd.mathworks.com/supportfiles/downloads/R2022b/Release/7/deployment_files/installer/complete/maci64/MATLAB_Runtime_R2022b_Update_7_maci64.dmg.zip
+    unzip MATLAB_Runtime_R2022b_Update_7_maci64.dmg.zip
     ```
 
-- ダウンロードフォルダにある MATLAB_Runtime_R2020b_Update_8_maci64.dmg をダブルクリックします
+- ダウンロードフォルダにある MATLAB_Runtime_R2022b_Update_7_maci64.dmg をダブルクリックします
 
 - InstallForMacOSX をダブルクリックします。**インストール先はデフォルトのまま変更しないでください**
 
-#### 17.2. SPM12 standalone のインストール
+### SPM12 standalone のインストール
 
-- 以下で SPM12 standalone を入手し、/opt の下にインストールします。
+- 以下で SPM12 standalone を入手し、/Applications の下にインストールします。
 
     ```
     cd ~/Downloads
-    curl -O https://www.nemotos.net/l4n-abis/macOS/spm12_standalone_maci64_v99.zip
-    sudo unzip spm12_standalone_maci64_v99.zip -d /opt/
+    curl -O https://www.nemotos.net/l4n-abis/macOS_2023/spm12_maci64.zip
+    unzip spm12_maci64.zip -d /Applications/
     echo "" >> ~/.bash_profile
     echo "# Alias for SPM12" >> ~/.bash_profile
-    echo "alias spm='/opt/spm12_standalone/run_spm12.sh /Applications/MATLAB/MATLAB_Runtime/v99'" >> ~/.bash_profile
+    echo "alias spm='/Applications/spm12_standalone/run_spm12.sh /Applications/MATLAB/MATLAB_Runtime/R2022b'" >> ~/.bash_profile
     ```
 
 - 一度ターミナルを閉じます。
 
-#### 17.3. SPM12 standalone の確認
+### SPM12 standalone の確認
 
-- ターミナルを起動した後、spm と入力すればSPMが起動します。ただ、初回は起動するまでに数分時間がかかるため、焦らずにお待ちください
+- GUIとコマンドラインのどちらからも起動できます
+
+- GUI の場合は、アプリケーションの中にある spm12_standalone の中の spm をダブルクリックしてください
+
+- コマンドラインの場合は、ターミナルを起動した後、spm と入力すればSPMが起動します。ただ、初回は起動するまでに数分時間がかかるため、焦らずにお待ちください
 
 
     ```
     spm
     ```
 
-#### 17.4. CONN 21.a standalone のインストール
+### CONN 22.a standalone のインストール
 
 - CONN は以下の方法でインストールできます
 
     ```
     cd ~/Downloads
-    curl -O https://www.nemotos.net/l4n-abis/macOS/conn21a_standalone_maci64_v99.zip
-    unzip conn21a_standalone_maci64_v99.zip -d /Applications/
+    curl -O https://www.nemotos.net/l4n-abis/macOS_2023/conn22a_maci64.zip
+    unzip conn22a_maci64.zip -d /Applications/
     echo "" >> ~/.bash_profile
-    echo "# Alias for CONN 21.a" >> ~/.bash_profile
-    echo "alias conn='/Applications/conn21a_standalone/run_conn.sh /Applications/MATLAB/MATLAB_Runtime/v99'" >> ~/.bash_profile
+    echo "# Alias for CONN 22.a" >> ~/.bash_profile
+    echo "alias conn='/Applications/conn22a_standalone/run_conn.sh /Applications/MATLAB/MATLAB_Runtime/R2022b'" >> ~/.bash_profile
     ```
 
 - ターミナルを一度終了します
 
-#### 17.5. CONN 21.a standalone の確認
+#### CONN 22.a standalone の確認
 
 - GUIとコマンドラインのどちらからも起動できます
 
-- GUI の場合は、アプリケーションの中にある conn21a_standalone の中の conn をダブルクリックしてください
+- GUI の場合は、アプリケーションの中にある conn22a_standalone の中の conn をダブルクリックしてください
 
 - ターミナルの場合は、ターミナルから conn とタイプすれば起動します
 
@@ -589,20 +600,4 @@ ANTS
     conn
     ```
 
-
-<a id="anchor4"></a>
-## 一括インストールスクリプト
-- 以上で示した作業を半自動で行うスクリプトを準備しました
-- FreeSurferのライセンスだけ、https://surfer.nmr.mgh.harvard.edu/registration.html にアクセスして事前に入手し、ダウンロードフォルダに保存してください
-- 途中、何度もパスワードを聞かれますので、適宜進捗状況をご確認ください
-- インストール後、上記の個別のソフトウェアのセットアップを参照いただき、それぞれのソフトウェアが正しくインストールされたかご確認ください
-- ターミナルから以下を実行してください
-
-    ```
-    cd ~/Downloads
-    curl -O https://raw.githubusercontent.com/kytk/abis-web-202212/main/setup_macnative.sh
-    bash setup_macnative.sh
-    ```
-
-- ただし、これは個人の環境によって大きな差があるので、ご自身で解決できる方のみ使用されてください。初心者の方は、上の指示に従ってひとつずつインストールしてください
 
