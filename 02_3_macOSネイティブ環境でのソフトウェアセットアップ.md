@@ -234,7 +234,12 @@
 
 - こうすると、以下の画面が出ます
 
+    <img src="img/dcm2niix_1.png" width="75%">
+
 - これに対して、「システム設定」→「プライバシーとセキュリティ」から「このまま許可」をクリックします
+
+    <img src="img/dcm2niix_2.png" width="75%">
+
 
 - 改めて、以下を実行します
     ```
@@ -242,6 +247,10 @@
     ```
 
 - そうすると下記の画面が出るので、そこで「開く」をクリックします。以下のようになればOKです
+
+    <img src="img/dcm2niix_3.png" width="75%">
+
+
     ```
     Compression will be faster with 'pigz' installed http://macappstore.org/pigz/
     Chris Rorden's dcm2niiX version v1.0.20230411  (JP2:OpenJPEG) (JP-LS:CharLS) Clang12.0.0 ARM (64-bit MacOS)
