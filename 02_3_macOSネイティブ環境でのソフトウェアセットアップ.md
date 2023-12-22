@@ -234,7 +234,7 @@
 
 - こうすると、以下の画面が出ます
 
-    <img src="img/dcm2niix_1.png" width="75%">
+    <img src="img/dcm2niix_1.png" width="25%">
 
 - これに対して、「システム設定」→「プライバシーとセキュリティ」から「このまま許可」をクリックします
 
@@ -248,7 +248,7 @@
 
 - そうすると下記の画面が出るので、そこで「開く」をクリックします。以下のようになればOKです
 
-    <img src="img/dcm2niix_3.png" width="75%">
+    <img src="img/dcm2niix_3.png" width="25%">
 
 
     ```
