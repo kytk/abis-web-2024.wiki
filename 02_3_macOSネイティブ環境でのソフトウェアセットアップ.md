@@ -232,7 +232,7 @@
     /Applications/dcm2niix/dcm2niix --version
     ```
 
-- こうすると、以下の画面が出ます
+- こうすると、以下の画面が出ますので、一度「キャンセル」をクリックします
 
     <img src="img/dcm2niix_1.png" width="25%">
 
