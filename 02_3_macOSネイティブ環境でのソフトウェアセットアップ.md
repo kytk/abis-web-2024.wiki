@@ -22,12 +22,14 @@
 
     ```
     echo $SHELL
+
     ```
 
 - この結果が、/bin/bash (もしくは/usr/local/bin/bash) でない方は、以下のコマンドをタイプしてください
 
     ```
     chsh -s /bin/bash
+
     ```
 
 - この後、ターミナルを起動し直すと、bashに変わります。確認のためには、`echo $SHELL` を実行し、その結果が /bin/bash であることを確認してください
@@ -68,7 +70,6 @@
 <a id="anchor3"></a>
 ## ソフトウェア毎のインストールおよび確認方法
 
-
 ## git (バージョン指定なし)
 
 ### gitのインストール
@@ -76,6 +77,7 @@
 
     ```
     xcode-select --install
+
     ```
 
 ### gitの確認
@@ -83,6 +85,7 @@
 
     ```
     git --version
+
     ```
 
 ----
@@ -93,6 +96,7 @@
 
     ```
     /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+
     ```
 
 - すでにHomebrewをインストールされている方は以下によってアップデートしてください
@@ -100,12 +104,14 @@
     ```
     brew update
     brew upgrade
+
     ```
 
 ### Homebrewの確認
 - 以下でbrewでインストールできるアプリが確認できます
     ```
     brew list
+
     ```
 
 ----
@@ -123,6 +129,7 @@
 
     ```
     conda deactivate
+
     ```
 
 - これにより、ターミナルの表示は以下になり、(base)の表示がなくなります
@@ -138,6 +145,7 @@
     cd ~/abis
     python3 -m venv python-abis
     source python-abis/bin/activate
+
     ```
 
 - そうすると、以下のように表示が変わります
@@ -147,9 +155,11 @@
 
 ### PyDicom, Python-gdcm, Numpy, Jupyterのインストール
 - 以下のようにしてpydicom, python-gdcm, numpy, jupyter をインストールします
+
     ```
     python3 -m pip install --upgrade pip
     pip install pydicom python-gdcm numpy
+
     ```
 
 - さらに以下により、jupyter用のbashとoctaveカーネルをインストールします
@@ -158,11 +168,13 @@
     pip install bash_kernel
     python3 -m bash_kernel.install
     pip install octave_kernel
+
     ```
 
 - これで、クリーンなPython環境が構築できます。なお、これを使う必要がなくなった場合は、以下で仮想環境から抜けられます
     ```
     deactivate
+
     ```
 
 ----
@@ -174,6 +186,7 @@
 
     ```
     brew install octave
+
     ```
 
 ### Octaveの確認
@@ -181,6 +194,7 @@
 
     ```
     octave --version
+
     ```
 
 - GNU Octave, version 8.4.0 と表示されればOKです(バージョンは重要ではありませんので、古くても大丈夫です)
@@ -224,12 +238,14 @@
     ```
     mkdir /Applications/dcm2niix
     cp ~/Downloads/dcm2niix /Applications/dcm2niix
+
     ```
 
 ### dcm2niix の確認
 - 以下を実行します
     ```
     /Applications/dcm2niix/dcm2niix --version
+
     ```
 
 - こうすると、以下の画面が出ますので、一度「キャンセル」をクリックします
@@ -244,6 +260,7 @@
 - 改めて、以下を実行します
     ```
     /Applications/dcm2niix/dcm2niix --version
+
     ```
 
 - そうすると下記の画面が出るので、そこで「開く」をクリックします。以下のようになればOKです
@@ -263,11 +280,13 @@
     echo '' >> ~/.bash_profile
     echo '#dcm2niix' >> ~/.bash_profile
     echo 'PATH=/Applications/dcm2niix:$PATH' >> ~/.bash_profile
+
     ```
 
 - ターミナルを一度閉じ、新たにターミナルを開いた後、以下を実行してください
     ```
     dcm2niix --version
+
     ```
 
 - こうなればOKです
@@ -289,6 +308,7 @@
 
     ```
     brew install tree
+
     ```
 
 ### treeの確認
@@ -296,6 +316,7 @@
 
     ```
     tree -d -L 2
+
     ```
 
 - ご自身がいるディレクトリの下にあるサブディレクトリが2階層まで表示されます
@@ -310,6 +331,7 @@
 
     ```
     brew install --cask xquartz
+
     ```
 
 ### XQuartzの確認
@@ -326,6 +348,7 @@
     cd ~/Downloads
     curl -O https://www.nemotos.net/l4n-abis/macOS_2023/fslinstaller.py
     /usr/bin/python3 fslinstaller.py -d /usr/local/fsl
+
     ```
 
 - インストール完了後、FSLの設定は .bash_profile に記載されます。これが終わったら一度ログアウトし、再びログインします
@@ -335,6 +358,7 @@
 
     ```
     fsl
+
     ```
 
 - これでFSLが立ち上がればOKです。6.0.7.6のはずです
@@ -349,6 +373,7 @@
 
     ```
     sudo bash -c "$(curl -fsSL https://raw.githubusercontent.com/MRtrix3/macos-installer/master/install)"
+
     ```
 
 ### MRtrix3の確認
@@ -356,6 +381,7 @@
 
     ```
     mrview
+
     ```
 
 - MRViewが起動すれば大丈夫です
@@ -381,6 +407,7 @@
       echo 'export ANTSPATH=$HOME/ANTS/install/bin' >> ~/.bash_profile
       echo 'export PATH=$PATH:$ANTSPATH' >> ~/.bash_profile
     fi
+
     ```
 
 - Apple M1/M2/M3の場合
@@ -396,6 +423,7 @@
       echo 'export ANTSPATH=$HOME/ANTS/install/bin' >> ~/.bash_profile
       echo 'export PATH=$PATH:$ANTSPATH' >> ~/.bash_profile
     fi
+
     ```
 
 
@@ -406,6 +434,7 @@
 
     ```
     ANTS
+
     ```
 
 - "call ANTS or ANTS --help" と出れば大丈夫です
@@ -425,6 +454,7 @@
     cd ~/Downloads
     curl -O https://gitlab.com/kytk/fs-scripts/-/raw/master/fs_setup_7.4.1_mac.sh
     bash fs_setup_7.4.1_mac.sh
+
     ```
 
 - チュートリアルで使うスクリプト集も手に入れます。ホームディレクトリの下に git フォルダを作成し、その下に入手します。
@@ -433,6 +463,7 @@
     [ ! -d ~/git ] && mkdir ~/git
     cd ~/git
     git clone https://gitlab.com/kytk/fs-scripts.git
+
     ```
 
 - パスを設定します
@@ -440,6 +471,7 @@
     ```
     cd fs-scripts
     bash addpath.sh
+
     ```
 
 - こうすると、以下のように質問されます。
@@ -459,11 +491,12 @@
 
     ```
     fs_check_install.sh
+
     ```
 
 - Freeviewが起動します。
 
-    <img src="img/freeview.png" width="40%">
+    <img src="img/freeview.png" width="50%">
 
 ### 海馬解析のためのMCRをインストール
 
@@ -471,6 +504,7 @@
 
     ```
     fs7_dl_mcr2019b.sh
+
     ```
 
 - 30分くらいかかると思いますがインストールされます
@@ -489,6 +523,7 @@
     ```
     cd #ホームディレクトリに移動します
     git clone https://github.com/spm/spm12.git
+
     ```
 
 - SPMはmacOSのセキュリティで実行できないことがあるため、この問題を回避するために、ターミナルから以下を実行します
@@ -496,6 +531,7 @@
     ```
     sudo xattr -r -d com.apple.quarantine ~/spm12
     sudo find ~/spm12 -name '*.mexmaci64' -exec spctl --add {} \;
+
     ```
 
 - この後、Matlabのパス設定で、/Users/ご自分のユーザ名/spm12 を指定してください
@@ -523,6 +559,7 @@
     mv conn conn22a
     [ ! -d ~/conn ] && mkdir ~/conn
     cp -r conn22a ~/conn
+
     ```
 
 - その後、Matlab のパス設定で、/Users/ご自分のユーザ名/conn/conn22a を指定してください
@@ -549,6 +586,7 @@
     cd ~/Downloads
     curl -O https://ssd.mathworks.com/supportfiles/downloads/R2022b/Release/7/deployment_files/installer/complete/maci64/MATLAB_Runtime_R2022b_Update_7_maci64.dmg.zip
     unzip MATLAB_Runtime_R2022b_Update_7_maci64.dmg.zip
+
     ```
 
 - ダウンロードフォルダにある MATLAB_Runtime_R2022b_Update_7_maci64.dmg をダブルクリックします
@@ -566,6 +604,7 @@
     echo "" >> ~/.bash_profile
     echo "# Alias for SPM12" >> ~/.bash_profile
     echo "alias spm='/Applications/spm12_standalone/run_spm12.sh /Applications/MATLAB/MATLAB_Runtime/R2022b'" >> ~/.bash_profile
+
     ```
 
 - 一度ターミナルを閉じます。
@@ -595,6 +634,7 @@
     echo "" >> ~/.bash_profile
     echo "# Alias for CONN 22.a" >> ~/.bash_profile
     echo "alias conn='/Applications/conn22a_standalone/run_conn.sh /Applications/MATLAB/MATLAB_Runtime/R2022b'" >> ~/.bash_profile
+
     ```
 
 - ターミナルを一度終了します
