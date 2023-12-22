@@ -146,10 +146,10 @@
     ```
 
 ### PyDicom, Python-gdcm, Numpy, Jupyterのインストール
-- 以下のようにしてpydicom, gdcm, numpy, jupyter をインストールします
+- 以下のようにしてpydicom, python-gdcm, numpy, jupyter をインストールします
     ```
     python3 -m pip install --upgrade pip
-    pip install pydicom gdcm numpy
+    pip install pydicom python-gdcm numpy
     ```
 
 - さらに以下により、jupyter用のbashとoctaveカーネルをインストールします
