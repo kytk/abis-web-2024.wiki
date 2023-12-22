@@ -383,7 +383,7 @@
     fi
     ```
 
-- Apple M1/M2の場合
+- Apple M1/M2/M3の場合
 
     ```
     cd ~/Downloads
