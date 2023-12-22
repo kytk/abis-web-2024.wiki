@@ -466,12 +466,12 @@
     cd ~/Downloads
     cpu=$(uname -a | awk '{ print $NF }')
     if [ $cpu == 'x86_64' ]; then
-      archive=NODDI_maci64.zip
+      curl -O https://www.nemotos.net/l4n-abis/macOS_2023/NODDI_maci64.zip
+      unzip NODDI_maci64.zip
     else
-      archive=NODDI_arm64.zip
+      curl -O https://www.nemotos.net/l4n-abis/macOS_2023/NODDI_arm64.zip
+      unzip NODDI_arm64.zip
     fi
-    curl -O https://www.nemotos.net/l4n-abis/macOS_2023/${archive}
-    unzip ${archive}
     
     ```  
 
