@@ -9,10 +9,10 @@
 - [01_PCのスペック](01_PCのスペック)
 
 - 02_解析環境のセットアップ
-    - [02_1_Windows_Lin4Neuroのセットアップ](02_1_Windows_Lin4Neuroのセットアップ)
-    - [02_2_Intel_macOS_Lin4Neuroのセットアップ](02_2_Intel_macOS_Lin4Neuroのセットアップ)
-    - [02_3_macOSネイティブ環境でのソフトウェアセットアップ](02_3_macOSネイティブ環境でのソフトウェアセットアップ)
-    - 02_4_Lin4Neuro_Starter_model(現在準備中)
+    - [Windows_Lin4Neuroのセットアップ](02_1_Windows_Lin4Neuroのセットアップ)
+    - [Intel_macOS_Lin4Neuroのセットアップ](02_2_Intel_macOS_Lin4Neuroのセットアップ)
+    - [macOSネイティブ環境でのソフトウェアセットアップ](02_3_macOSネイティブ環境でのソフトウェアセットアップ)
+    - [Lin4Neuro_Starter_model](02_4_Lin4Neuro_Starter_model)
 
 - 03_チュートリアル用テキスト・データ配布リポジトリのセットアップ
     - 2024年1月
