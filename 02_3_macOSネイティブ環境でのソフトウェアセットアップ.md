@@ -590,7 +590,8 @@
     ```
     cd ~/Downloads
     curl -O https://www.nemotos.net/l4n-abis/macOS_2023/conn22a_maci64.zip
-    unzip conn22a_maci64.zip -d /Applications/
+    [ -d /Applications/conn22a_standalone ] || mkdir /Applications/conn22a_standalone
+    unzip conn22a_maci64.zip -d /Applications/conn22a_standalone
     echo "" >> ~/.bash_profile
     echo "# Alias for CONN 22.a" >> ~/.bash_profile
     echo "alias conn='/Applications/conn22a_standalone/run_conn.sh /Applications/MATLAB/MATLAB_Runtime/R2022b'" >> ~/.bash_profile
