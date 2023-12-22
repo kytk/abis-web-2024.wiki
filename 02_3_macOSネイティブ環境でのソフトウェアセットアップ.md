@@ -339,7 +339,7 @@
 
 - これでFSLが立ち上がればOKです。6.0.7.6のはずです
 
-    <img src="img/fsl.png" width="30%">
+    <img src="img/fsl_6.0.7.6.png" width="30%">
 
 ----
 
