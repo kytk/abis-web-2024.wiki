@@ -140,6 +140,7 @@
     source python-abis/bin/activate
     ```
 
+
 - そうすると、以下のように表示が変わります
     ```
     (python-abis) ユーザ名@ホスト名:~$
