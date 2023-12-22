@@ -222,14 +222,15 @@
     - https://github.com/rordenlab/dcm2niix/releases/download/v1.0.20230411/dcm2niix_macos.zip
 - zipを解凍するとdcm2niixができます。これをターミナルから/Applications/dcm2niix に移動します
     ```
-    mkdir /Applications/dcm2niix.app
-    mv dcm2niix /Applications/dcm2niix.app
+    unzip dcm2niix_macosx.zip
+    mkdir /Applications/dcm2niix
+    cp ~/Downloads/dcm2niix /Applications/dcm2niix
     ```
 
 ### dcm2niix の確認
 - 以下を実行します
     ```
-    /Applications/dcm2niix.app/dcm2niix --version
+    /Applications/dcm2niix/dcm2niix --version
     ```
 
 - こうすると、以下の画面が出ます
@@ -238,7 +239,7 @@
 
 - 改めて、以下を実行します
     ```
-    /Applications/dcm2niix.app/dcm2niix --version
+    /Applications/dcm2niix/dcm2niix --version
     ```
 
 - そうすると下記の画面が出るので、そこで「開く」をクリックします。以下のようになればOKです
@@ -253,7 +254,7 @@
     ```
     echo '' >> ~/.bash_profile
     echo '#dcm2niix' >> ~/.bash_profile
-    echo 'PATH=/Applications/dcm2niix.app:$PATH' >> ~/.bash_profile
+    echo 'PATH=/Applications/dcm2niix:$PATH' >> ~/.bash_profile
     ```
 
 - ターミナルを一度閉じ、新たにターミナルを開いた後、以下を実行してください
