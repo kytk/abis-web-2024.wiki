@@ -220,10 +220,10 @@
 ### dcm2niix のインストール
 - 最新版のdcm2iix は以下のリンクから入手できます
     - https://github.com/rordenlab/dcm2niix/releases/download/v1.0.20230411/dcm2niix_macos.zip
-- zipを解凍するとdcm2niixができます。これをターミナルから/Applications/dcm2niix に移動します
+- Safariでダウンロードすると自動でzipが解凍されてdcm2niixができます。これをターミナルから/Applications/dcm2niix に移動します
     ```
-    unzip dcm2niix_macosx.zip
     mkdir /Applications/dcm2niix
+    cd ~/Downloads
     cp ~/Downloads/dcm2niix /Applications/dcm2niix
     ```
 
