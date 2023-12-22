@@ -441,6 +441,46 @@
 
 ----
 
+## NODDI toolbox
+
+### Matlab Runtime R2022b の入手
+
+- ターミナルに以下を入力し、Matlab Runtime R2022b を入手します。Intel Mac, Apple M1 ともに共通です。
+
+    ```
+    cd ~/Downloads
+    curl -O https://ssd.mathworks.com/supportfiles/downloads/R2022b/Release/7/deployment_files/installer/complete/maci64/MATLAB_Runtime_R2022b_Update_7_maci64.dmg.zip
+    unzip MATLAB_Runtime_R2022b_Update_7_maci64.dmg.zip
+
+    ```
+
+- ダウンロードフォルダにある MATLAB_Runtime_R2022b_Update_7_maci64.dmg をダブルクリックします
+
+- InstallForMacOSX をダブルクリックします。**インストール先はデフォルトのまま変更しないでください**
+
+### NODDI toolbox のインストール
+
+- 以下でNODDI toolboxをダウンロードし、/Applications にインストールします
+
+    ```
+    cd ~/Downloads
+    cpu=$(uname -a | awk '{ print $NF }')
+    if [ $cpu == 'x86_64' ]; then
+      archive=NODDI_maci64.zip
+    else
+      archive=NODDI_arm64.zip
+    fi
+    curl -O https://www.nemotos.net/l4n-abis/macOS_2023/${archive}
+    unzip ${archive}
+    
+    ```  
+
+### NODDI Toolbox の確認
+
+- 以下で確認します
+
+----
+
 ## FreeSurfer (7.4.1)
 
 ### license.txt の入手
