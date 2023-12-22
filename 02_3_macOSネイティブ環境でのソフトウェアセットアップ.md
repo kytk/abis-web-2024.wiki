@@ -477,7 +477,7 @@
 
 ----
 
-## SPM12 と CONN22.a : Matlab をお持ちの場合
+## SPM12 と CONN 22.a : Matlab をお持ちの場合
 - SPM と CONN はMatlabを持っているか持っていないかでインストールの方法が変わります。Matlab をお持ちでない方は、次の "SPM と CONN: Matlab をお持ちでない場合" に従ってセットアップをしてください
 
 - Matlab R2023b 以降、Apple siliconにnative対応しましたが、ときにバグがあるようです。チュートリアルは、Matlab R2022b の環境で構築しています。
@@ -537,9 +537,9 @@
 とタイプし、CONNが起動すればOKです
 
 
-## SPM12 と CONN21.a : Matlab をお持ちでない場合
+## SPM12 と CONN 22.a : Matlab をお持ちでない場合
 
-- チュートリアル用に SPM12 と CONN21.a を Matlab がなくても動作するようにスタンドアロン版を作成しました。Intel macでもApple siliconでも動作します。以下に従ってセットアップを行ってください
+- チュートリアル用に SPM12 と CONN 22.a を Matlab がなくても動作するようにスタンドアロン版を作成しました。Intel macでもApple siliconでも動作します。以下に従ってセットアップを行ってください
 
 ### Matlab Runtime R2022b の入手
 
