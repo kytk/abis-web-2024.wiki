@@ -212,7 +212,7 @@
     - https://github.com/rordenlab/MRIcroGL/releases/download/v1.2.20220720/MRIcroGL_macOS.dmg
 
 ### MRIcroGLの確認
-- SpotLightでMRIcroGLと検索し、起動すればOKです
+- アプリケーションからMRIcroGLを実行し、起動すればOKです
 
 ----
 
