@@ -396,8 +396,8 @@
 
     ```
     cd ~/Downloads
-    curl -O https://www.nemotos.net/l4n-abis/macOS_2023/ANTS_x64.zip
-    unzip ANTS_x64.zip -d ~/
+    curl -O https://www.nemotos.net/l4n-abis/macOS_2023/ANTS_maci64.zip
+    unzip ANTS_maci64.zip -d ~/
     grep '$HOME/ANTS/install/bin' ~/.bash_profile > /dev/null
     if [ $? -eq 1 ]; then
       echo "" >> ~/.bash_profile
