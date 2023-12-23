@@ -169,7 +169,7 @@
 
     ```
 
-- これで、クリーンなPython環境が構築できます。なお、これを使う必要がなくなった場合は、以下で仮想環境から抜けられます
+- これで、クリーンなPython環境が構築できます。以下のコマンドで、仮想環境を終了します
     ```
     deactivate
 
@@ -476,6 +476,15 @@
 ### NODDI Toolbox の確認
 
 - 以下で確認します
+    ```
+    /Applications/NODDI/run_noddi.sh
+    ```
+
+- 以下のようなメッセージが出ます
+    ```
+    Usage:
+    /Applications/NODDI/run_noddi.sh <deployedMCRroot> <DWI directory> <DWI NIFTI name> <bval name> <bvec name> <mask NIfTI name> <number of cores>
+    ```
 
 ----
 
