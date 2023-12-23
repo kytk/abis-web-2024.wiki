@@ -605,7 +605,7 @@
     cd conn22a
     mv conn conn22a
     [ ! -d ~/conn ] && mkdir ~/conn
-    cp -r conn22a ~/conn
+    cp -r conn22a ~/conn/
 
     ```
 
