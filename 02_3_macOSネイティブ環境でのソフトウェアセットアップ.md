@@ -537,7 +537,7 @@
 - ターミナルを新しく立ち上げた上で以下のコマンドをタイプしてください
 
     ```
-    fs_check_install.sh
+    fs_check_install.sh &
 
     ```
 
@@ -627,7 +627,7 @@
 
 ### Matlab Runtime R2022b の入手
 
-- ターミナルに以下を入力し、Matlab Runtime R2022b を入手します。Intel Mac, Apple M1 ともに共通です。
+- ターミナルに以下を入力し、Matlab Runtime R2022b を入手します。Intel Mac, Apple M1 ともに共通です。なお、上記でNODDI toolboxのインストールの際にインストールしていたら、同じものなので再度のインストールは不要です。次に進んでください
 
     ```
     cd ~/Downloads
