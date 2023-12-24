@@ -48,6 +48,7 @@
 - Octave
 - AlizaMS
 - MRIcroGL
+- Mango
 - tree
 - XQuartz
 - FSL
@@ -296,6 +297,15 @@
     ```
 
 ----
+## Mango
+
+- 以下のリンクからMangoをダウンロードします
+    - https://mangoviewer.com/downloads/mango_mac.zip
+
+- zipファイルを解凍するとmangoinstaller.pkg ができますので、それをダブルクリックしてインストールします
+
+----
+
 
 ## tree (バージョン指定なし)
 
