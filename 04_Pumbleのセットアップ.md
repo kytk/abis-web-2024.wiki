@@ -4,5 +4,5 @@
 
 - テストスクリプトを実行し、Googleフォームで数値を報告した後、正しければ次のページに以下の表示がなされます。こちらのPumbleのリンクをクリックしてください
 
-    [!pumbleリンク](img/pumble_00.png)
+    ![pumbleリンク](img/pumble_00.png)
 
