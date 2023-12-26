@@ -153,7 +153,7 @@
     ```
 
 ### PyDicom, Python-gdcm, dcm2bids, heudiconv, Numpy, Jupyterのインストール
-- 以下のようにしてpydicom, python-gdcm, dcm2bids, heudiconv, numpy, jupyter をインストールします
+- 以下のようにしてpydicom, python-gdcm, dcm2bids, heudiconv, numpy をインストールします
 
     ```
     python3 -m pip install --upgrade pip
