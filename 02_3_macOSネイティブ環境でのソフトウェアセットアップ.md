@@ -152,12 +152,12 @@
     (python-abis) ユーザ名@ホスト名:~$
     ```
 
-### PyDicom, Python-gdcm, Numpy, Jupyterのインストール
-- 以下のようにしてpydicom, python-gdcm, numpy, jupyter をインストールします
+### PyDicom, Python-gdcm, dcm2bids, heudiconv, Numpy, Jupyterのインストール
+- 以下のようにしてpydicom, python-gdcm, dcm2bids, heudiconv, numpy, jupyter をインストールします
 
     ```
     python3 -m pip install --upgrade pip
-    pip install pydicom python-gdcm numpy
+    pip install pydicom python-gdcm dcm2bids heudiconv numpy
 
     ```
 
@@ -169,6 +169,8 @@
     pip install octave_kernel
 
     ```
+
+
 
 - これで、クリーンなPython環境が構築できます。以下のコマンドで、仮想環境を終了します
     ```
