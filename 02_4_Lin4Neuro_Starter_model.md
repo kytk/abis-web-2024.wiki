@@ -14,4 +14,65 @@ COI: 根本清貴は、Lin4Neuroを開発していますが、アミュレット
     git pull
     ```
 
+- FreeSurfer のライセンスを取得してください。https://surfer.nmr.mgh.harvard.edu/registration.html　に必要事項を記入すると、licnse.txt が添付されたメールが送られてきます。それを、Lin4Neuroの Donwloads の下に保存してください。
+
+- 以下で、FreeSurfer 7.4.1 のインストールを実行します。
+
+    ```
+    cd installer-scripts
+    ./freesurfer7.4.1_installer.sh
+    ```
+
+- まず、以下の質問が出ます。これは `yes` とタイプしてください。
+
+    ```
+    This script will download and install Freesurfer in Ubuntu
+    You need to prepare license.txt beforehand.
+    license.txt should be placed in /home/kiyotaka/Downloads
+    Are you sure you want to begin the installation of FreeSurfer? (yes/no)
+    ```
+
+- 次の質問はVirtualBox関連です。これは、`no` とタイプしてください。
+
+    ```
+    Begin installation.
+    Do you want to modify recon-all for VirtualBox environment? (yes/no)
+    ```
+
+- そうすると、インストールがはじまります。数時間かかると思ってください。インストールが終わると以下の画面になります。
+
+    ```
+    Installation finished!
+    If you have installed previous version of FreeSurfer, please check
+    ~/.bash_aliases and suppress the previous version
+    Now close this terminal, open another terminal, then run freeview.
+    ```
+
+- ターミナルを一度終了し、新たにターミナルを起動してください。ターミナルの上に以下の表示がされていることを確認してください。
+
+    ```
+    -------- freesurfer-linux-ubuntu22_x86_64-7.4.1-20230614-7eb8460 --------
+    Setting up environment for FreeSurfer/FS-FAST (and FSL)
+    FREESURFER_HOME   /usr/local/freesurfer/7.4.1
+    FSFAST_HOME       /usr/local/freesurfer/7.4.1/fsfast
+    FSF_OUTPUT_FORMAT nii.gz
+    SUBJECTS_DIR      /home/kiyotaka/freesurfer/7.4.1/subjects
+    MNI_DIR           /usr/local/freesurfer/7.4.1/mni
+    FSL_DIR           /usr/local/fsl
+    ```
+
+- もし、FreeSurferの前のバージョンもあらわれているような状態のときは、`gedit ~/.bash_aliases` で、Freesurferの前のバージョンの設定のところで、行頭に `#` をつけてコメントアウトしてください。
+
+- テストします。以下を実行してください。
+
+    ```
+    fs_check_install.sh
+    ```
+
+- この結果、以下の表示がされれば成功です。
+
+    ![freesurfer_check](https://github.com/kytk/abis-web-2024/assets/3321601/0066e9cb-0dd1-44c9-a894-86e5c4595e25)
+
+
+
 
