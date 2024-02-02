@@ -120,3 +120,12 @@ COI: 根本清貴は、Lin4Neuroを開発していますが、アミュレット
 
 - この結果が `Success! fs-scripts is added to path.` となれば設定完了です。
 
+### Matlab Compiler Runtime (MCR) のインストール
+
+- FreeSurfer用に、Matlab MCRをインストールします。
+
+    ```
+    cd ~/git/fs-scripts
+    ./fs7_dl_mcr2019b.sh
+    ```
+
