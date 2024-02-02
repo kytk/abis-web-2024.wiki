@@ -6,6 +6,7 @@ COI: 根本清貴は、Lin4Neuroを開発していますが、アミュレット
 
 ### 2月17日: FreeSurfer
 
+### FreeSurferのインストール
 - リポジトリのアップデートをお願いします。以下をコピペしてください。
 
     ```
@@ -73,6 +74,49 @@ COI: 根本清貴は、Lin4Neuroを開発していますが、アミュレット
 
     ![freesurfer_check](https://github.com/kytk/abis-web-2024/assets/3321601/0066e9cb-0dd1-44c9-a894-86e5c4595e25)
 
+### FreeSurferスクリプトのセットアップ
 
+- ターミナルから以下を実行して、fs-scriptsをダウンロードします。
 
+    ```
+    cd ~/git
+    [[ ! -d fs-scripts ]] && git clone https://gitlab.com/kytk/fs-scripts
+    cd fs-scripts
+    git pull
+    ```
+
+- この結果、 `Already up to date.` となれば大丈夫です。
+
+- パスの設定をします。
+
+    ```
+    ./addpath.sh
+    ```
+
+- そうすると、以下の表示になります。
+
+    ```
+    Which OS are you using? Select number.
+    1) Linux
+    2) MacOS
+    3) quit
+    #? 
+    ```
+
+- 1 をタイプしてEnterを押すと、以下の表示になります。
+
+    ```
+    #? 1
+    PATH for fs-scripts was added to ~/.bash_aliases
+    Please close the terminal, re-open and run checkpath.sh.
+    ```
+
+- ターミナルを閉じて、またターミナルを起動し、以下を実行します。
+
+    ```
+    cd ~/git/fs-scripts
+    ./checkpath.sh
+    ```
+
+- この結果が `Success! fs-scripts is added to path.` となれば設定完了です。
 
