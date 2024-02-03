@@ -163,7 +163,7 @@ COI: 根本清貴は、Lin4Neuroを開発していますが、アミュレット
 - 以下のようなメッセージが出ます
     ```
     Usage:
-    /usr/local/NODDI/run_noddi.sh <deployedMCRroot> <DWI directory> <DWI NIFTI name> <bval name> <bvec name> <mask NIfTI name> <number of cores>
+    /usr/local/NODDI/run_noddi.sh <deployedMCRroot> args
     ```
 
 
