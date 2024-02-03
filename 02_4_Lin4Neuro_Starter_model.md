@@ -129,3 +129,41 @@ COI: 根本清貴は、Lin4Neuroを開発していますが、アミュレット
     ./fs7_dl_mcr2019b.sh
     ```
 
+### 2月18日: 拡散MRI
+
+## NODDI toolbox
+
+### Matlab Runtime R2022b の入手
+
+- ターミナルに以下を入力し、Matlab Runtime R2022b を入手します。
+
+    ```
+    codename=$(lsb_release -c | cut -f 2)
+    cd ~/git/lin4neuro-${codename}/installer-scripts
+    ./mcr_R2022b_installer.sh
+    ```
+
+### NODDI toolbox のインストール
+
+- 以下でNODDI toolboxをダウンロードし、/usr/local にインストールします
+
+    ```
+    cd ~/Downloads
+    curl -O https://www.nemotos.net/l4n-abis/NODDI_linux.zip
+    sudo unzip NODDI_linux.zip -d /usr/local/
+    ```  
+
+### NODDI Toolbox の確認
+
+- 以下で確認します
+    ```
+    /usr/local/NODDI/run_noddi.sh
+    ```
+
+- 以下のようなメッセージが出ます
+    ```
+    Usage:
+    /usr/local/NODDI/run_noddi.sh <deployedMCRroot> <DWI directory> <DWI NIFTI name> <bval name> <bvec name> <mask NIfTI name> <number of cores>
+    ```
+
+
