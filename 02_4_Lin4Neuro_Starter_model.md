@@ -168,6 +168,8 @@ COI: 根本清貴は、Lin4Neuroを開発していますが、アミュレット
 
 ### 3月9日: 安静時fMRI
 
+### CONN standalone のインストール
+
 - 以下で conn standalone をインストールします
 
     ```
@@ -176,7 +178,17 @@ COI: 根本清貴は、Lin4Neuroを開発していますが、アミュレット
     ./conn22a_installer_R2022b.sh
     ```
 
+### CONN standalone の確認
+
+- 以下で CONN standalone の実行を確認します。
+
+    ```
+    conn
+    ```
+
 ### 3月10日: タスクfMRI
+
+### SPM12 standalone のインストール
 
 - まず、SPM standalone が入っているかを確認します。
 
@@ -209,3 +221,12 @@ COI: 根本清貴は、Lin4Neuroを開発していますが、アミュレット
     cd ~/git/lin4neuro-jammy/installer-scripts
     spm12_installer_R2022b.sh
     ```
+### SPM12 standalone の確認
+
+- 以下でSPMが起動するか確認します。
+
+    ```
+    spm
+    ```
+
+
