@@ -166,4 +166,46 @@ COI: 根本清貴は、Lin4Neuroを開発していますが、アミュレット
     /usr/local/NODDI/run_noddi.sh <deployedMCRroot> args
     ```
 
+### 3月9日: 安静時fMRI
 
+- 以下で conn standalone をインストールします
+
+    ```
+    codename=$(lsb_release -c | cut -f 2)
+    cd ~/git/lin4neuro-${codename}/installer-scripts
+    ./conn22a_installer_R2022b.sh
+    ```
+
+### 3月10日: タスクfMRI
+
+- まず、SPM standalone が入っているかを確認します。
+
+    ```
+    ls /usr/local | grep spm12_standalone
+    ```
+
+- これで `spm12_standalone` と出力されたら、SPMは入っています。何もする必要はありません。入っていない場合に以下を実行してください。
+
+
+
+- 以下で spm12 standalone をインストールします。lin4neuro-focal (20.04) と lin4neuro-jammy (22.04) で入れるものが違うのでご注意ください。
+
+- まず、focal か jammy かどちらか判別します。
+
+    ```
+    lsb_release -c
+    ```
+
+- focal の方は以下を行ってください。適宜パスワードを聞かれたら、パスワードを入力してください。
+
+    ```
+    cd ~/git/lin4neuro-focal/installer-scripts
+    spm12_installer_v99.sh
+    ```
+
+- jammy の方は以下を行ってください。    
+
+    ```
+    cd ~/git/lin4neuro-jammy/installer-scripts
+    spm12_installer_R2022b.sh
+    ```
