@@ -6,51 +6,6 @@ COI: 根本清貴は、Lin4Neuroを開発していますが、アミュレット
 
 ### 2月17日: FreeSurfer
 
-### fs-scripts のセットアップ
-
-- ターミナルから以下を実行します。
-
-    ```
-    cd ~/git
-    git clone https://gitlab.com/kytk/fs-scripts.git
-    ```
-
-- そうすると、fs-scripts がダウンロードされます。次に、以下でパスを通します。
-
-    ```
-    cd ~/git/fs-scripts
-    ./addpath.sh
-    ```
-
-- 次の表示がされます。
-
-    ```
-    Which OS are you using? Select number.
-    1) Linux
-    2) MacOS
-    3) quit
-    #? 
-    ```
-
-- これで `1` をタイプしてEnterを押してください。すると、以下の表示がされます。
-
-    ```
-    PATH for fs-scripts was added to ~/.bash_aliases
-    Please close the terminal, re-open and run checkpath.sh.
-    ```
-
-- もう一度ターミナルを開いて、以下を実行します。
-
-    ```
-    cd ~/git/fs-scripts
-    ./checkpath.sh
-    ```
-
-- 以下の表示がされればOKです。
-
-    ```
-    Success! fs-scripts is added to path.
-    ```
 
 
 ### FreeSurferのインストール
