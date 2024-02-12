@@ -471,6 +471,7 @@
 ### NODDI toolbox のインストール
 
 - 以下でNODDI toolboxをダウンロードし、/Applications にインストールします
+- (2024/02/12 追記: Intel macOS用NODDI toolbox が不具合があったので差し替えました。以下を実行していただければ新しいものに差し替えることができます)
 
     ```
     cd ~/Downloads
