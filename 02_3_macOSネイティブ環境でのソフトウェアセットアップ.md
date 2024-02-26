@@ -607,18 +607,22 @@
 とタイプし、SPMが起動すればOKです
 
 ### CONN 22.a のインストール
+
+- 【2024/02/26追記】CONN 22.a のリンクが実態が CONN 21.a であることがわかりました。修正しましたので、改めて以下のコマンドをコピペすることで、正しい conn 22.aになります。
+
 - 異なるバージョンを使うことができるように、ホームディレクトリの下に conn を作成し、その下に、conn22a をインストールすることにします
 
 - ターミナルで以下をタイプします
 
     ```
+    [[ -d ~/conn/conn22a ]] && rm -rf ~/conn/conn22a
     cd ~/Downloads
-    curl -O https://www.nitrc.org/frs/download.php/12426/conn22a.zip
+    curl -O https://www.nitrc.org/frs/download.php/13316/conn22a.zip
     mkdir conn22a
     unzip conn22a.zip -d conn22a
     cd conn22a
     mv conn conn22a
-    [ ! -d ~/conn ] && mkdir ~/conn
+    [[ ! -d ~/conn ]] && mkdir ~/conn
     cp -r conn22a ~/conn/
 
     ```
