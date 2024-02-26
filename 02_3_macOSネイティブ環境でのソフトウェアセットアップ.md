@@ -616,6 +616,7 @@
 
     ```
     [[ -d ~/conn/conn22a ]] && rm -rf ~/conn/conn22a
+    [[ -f ~/Downloads/conn22a.zip ]] && rm -f ~/Downloads/conn22a.zip
     cd ~/Downloads
     curl -O https://www.nitrc.org/frs/download.php/13316/conn22a.zip
     mkdir conn22a
